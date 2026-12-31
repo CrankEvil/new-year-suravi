@@ -1,12 +1,5 @@
+
 node_modules
 dist
 .DS_Store
 *.local
-public/media/photos/*
-public/media/videos/*
-!public/media/photos/README.txt
-!public/media/videos/README.txt
-public/music/*.mp3
-public/music/*.m4a
-public/music/*.wav
-!public/music/README.txt
