@@ -135,7 +135,7 @@ export const NEW_YEAR_MESSAGE = {
   lines: [
 `Happy New Year, Suravi ❤️
 
-Sabai bhanda pahila ta hajur lai naya barsa ko dherai dherai subhakamana. I hope yo naya barsa hajur ko life ma dherai khusi, maya, success ra beautiful moments haru liyera aaos. Hajur le man dekhi socheko, chahेको ra sapana dekheko sabai kura haru bistaarai pura hudai jaos. Hajur ko face ma sadhai smile rahos, life ma jati nai difficulties aaye pani hajur le tyo sabai lai confidently face garna saknu hos.
+Sabai bhanda pahila ta hajur lai naya barsa ko dherai dherai subhakamana. I hope yo naya barsa hajur ko life ma dherai khusi, maya, success ra beautiful moments haru liyera aaos. Hajur le man dekhi socheko, chaheko ra sapana dekheko sabai kura haru bistaarai pura hudai jaos. Hajur ko face ma sadhai smile rahos, life ma jati nai difficulties aaye pani hajur le tyo sabai lai confidently face garna saknu hos.
 
 Naya barsa aayo, calendar change bhayo, another year started, tara kehi memories haru yesta hunchhan jun time change hudai ma kahile change hudainan. Mero lagi hajur sanga jodiyeka memories pani testai chhan. Kati kura haru ajhai pani yaad aauchhan, kati sano sano moments haru samjhera ajhai pani smile aauchha. Maybe hajur lai tyo sabai kura yaad nahola, tara mero lagi tyo moments haru genuinely special thiye.
 
