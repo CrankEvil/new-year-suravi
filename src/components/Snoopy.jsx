@@ -1,8 +1,11 @@
+
 // Snoopy artwork is cropped from the reference image supplied by the user.
 // The same real character appears throughout the experience; no fake beagle.
 export default function Snoopy({ pose = 'sitting', size = 140, className = '' }) {
   const dancing = pose === 'celebrate' || pose === 'dancing'
-  const src = dancing ? '/images/snoopy_dancing.png' : '/images/snoopy.png'
+  const src = dancing
+    ? `${import.meta.env.BASE_URL}images/snoopy_dancing.png`
+    : `${import.meta.env.BASE_URL}images/snoopy.png`
 
   return (
     <span

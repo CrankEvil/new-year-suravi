@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react'
 import StandingSnoopyRig from './StandingSnoopyRig'
 
@@ -44,7 +45,7 @@ export default function BeggingScene({ stage = 0 }) {
         {lying ? (
           <img
             className="begging-snoopy-lying"
-            src="/images/snoopy_lying.png"
+            src={`${import.meta.env.BASE_URL}images/snoopy_lying.png`}
             alt="Snoopy lying flat beside Suravi's legs"
             draggable="false"
           />
@@ -60,7 +61,7 @@ export default function BeggingScene({ stage = 0 }) {
       </div>
       <img
         className="suravi-cutout"
-        src="/images/suravi-cutout.png"
+        src={`${import.meta.env.BASE_URL}images/suravi-cutout.png`}
         alt="Suravi standing beside Snoopy"
         draggable="false"
       />

@@ -1,3 +1,4 @@
+
 import { motion, useReducedMotion } from 'framer-motion'
 
 // The layers are cropped from the supplied standing-Snoopy artwork. The
@@ -37,7 +38,7 @@ export default function StandingSnoopyRig({
     >
       <img
         className="standing-rig-layer standing-rig-legs"
-        src="/images/snoopy_standing_rig/legs.png"
+        src={`${import.meta.env.BASE_URL}images/snoopy_standing_rig/legs.png`}
         alt=""
         draggable="false"
       />
@@ -50,7 +51,7 @@ export default function StandingSnoopyRig({
       >
         <img
           className="standing-rig-layer"
-          src="/images/snoopy_standing_rig/torso.png"
+          src={`${import.meta.env.BASE_URL}images/snoopy_standing_rig/torso.png`}
           alt=""
           draggable="false"
         />
@@ -63,7 +64,7 @@ export default function StandingSnoopyRig({
         >
           <img
             className="standing-rig-layer"
-            src="/images/snoopy_standing_rig/head.png"
+            src={`${import.meta.env.BASE_URL}images/snoopy_standing_rig/head.png`}
             alt=""
             draggable="false"
           />
