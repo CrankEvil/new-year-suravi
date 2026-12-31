@@ -1,8 +1,8 @@
 // All personal content lives here. Photos and videos are bundled locally,
 // so the experience does not depend on Drive CORS or broken remote links.
-export const heroPhoto = '/media/photos/hero.jpg'
+export const heroPhoto = `${import.meta.env.BASE_URL}media/photos/hero.jpg`
 
-export const MUSIC_URL = import.meta.env.VITE_MUSIC_URL || '/music/song.mp3'
+export const MUSIC_URL = import.meta.env.VITE_MUSIC_URL || `${import.meta.env.BASE_URL}music/song.mp3`
 export const MUSIC_TITLE = 'our new year song'
 
 // Paste the real Google Form URL here or set VITE_GOOGLE_FORM_URL in .env.
@@ -82,7 +82,7 @@ const secrets = [
 ]
 
 export const PHOTOS = captions.map((caption, i) => {
-  const file = `/media/photos/photo-${String(i + 1).padStart(2, '0')}.jpg`
+  const file = `${import.meta.env.BASE_URL}media/photos/photo-${String(i + 1).padStart(2, '0')}.jpg`
   return { id: `photo-${i + 1}`, src: file, thumb: file, caption, hidden: secrets[i] }
 })
 
@@ -91,8 +91,8 @@ export const VIDEOS = Array.from({ length: 30 }, (_, i) => {
   return {
     id: `video-${number}`,
     title: `Video ${i + 1}`,
-    src: `/media/videos/video-${number}.mp4`,
-    poster: `/media/videos/poster-${number}.jpg`,
+    src: `${import.meta.env.BASE_URL}media/videos/video-${number}.mp4`,
+    poster: `${import.meta.env.BASE_URL}media/videos/poster-${number}.jpg`,
   }
 })
 
